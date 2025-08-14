@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Oddiy Chatbot</title>
+</head>
+<body>
+    <h1>Oddiy Chatbot</h1>
+    <form method="POST">
+        <input type="text" name="message" placeholder="Xabar yozing..." required>
+        <button type="submit">Yuborish</button>
+    </form>
+    {% if user_input %}
+        <p><b>Siz:</b> {{ user_input }}</p>
+        <p><b>Bot:</b> {{ bot_response }}</p>
+    {% endif %}
+</body>
+</html>
